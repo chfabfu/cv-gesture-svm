@@ -212,3 +212,8 @@ idle ──────────► active ──────────► 
 - **mouse**: 鼠标控制，V 手势食指指尖映射光标位置（EMA 平滑）
 
 投票机制：3 帧滑动窗口，至少 50% 帧一致才确认手势。
+n## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
+
+Copyright (c) 2025 chfabfu
