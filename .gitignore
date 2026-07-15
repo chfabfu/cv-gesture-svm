@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# PyInstaller
+*.spec
+*.exe
+
+# Pre-built game binaries
+road_rage_game/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screenshots (user generated)
+screenshots/
+
+# User trained models (generated at runtime)
+**/profiles/**/*.pkl
